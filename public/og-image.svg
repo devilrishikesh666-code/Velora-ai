@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Velora — cinematic AI assistant. Made by Rishikesh">
+  <title>Velora — Made by Rishikesh</title>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#c9a45c" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#c9a45c" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0a0908" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8c87e"/>
+      <stop offset="100%" stop-color="#c9a45c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0a0908"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="36" y="36" width="1128" height="558" rx="28" fill="none" stroke="#c9a45c" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Orb mark -->
+  <g transform="translate(600 196)">
+    <circle r="74" fill="none" stroke="#c9a45c" stroke-opacity="0.35" stroke-width="2"/>
+    <circle r="56" fill="none" stroke="#c9a45c" stroke-opacity="0.18" stroke-width="1.5"/>
+    <path d="M-34 -30 L0 38 L34 -30" fill="none" stroke="url(#gold)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cy="-52" r="5" fill="#c9a45c"/>
+  </g>
+
+  <text x="600" y="392" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="104" letter-spacing="14" fill="#f3ede2">VELORA</text>
+  <text x="600" y="452" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="3" fill="#a89f8d">A cinematic AI assistant — voice, memory, four modes</text>
+
+  <line x1="480" y1="500" x2="720" y2="500" stroke="#c9a45c" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="600" y="548" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" letter-spacing="4" fill="#c9a45c">Made by Rishikesh</text>
+</svg>

@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# environment files (keep .env.example tracked, never real secrets)
+.env
+.env*.local
+
+# server-side memory store
+data/
+
+# TypeScript / Next.js generated files
+*.tsbuildinfo
+next-env.d.ts
+
+# misc
+.DS_Store
+*.log
