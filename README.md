@@ -59,7 +59,7 @@ If neither provider key is set, `POST /api/chat` returns `503` with an explanato
 Velora is designed to deploy on [Render](https://render.com/) as a Web Service:
 
 - **Root Directory:** *(blank)*
-- **Build Command:** `npm install`
+- **Build Command:** `npm install && npm run build`
 - **Start Command:** `npm start`
 - **Instance:** Free (or any paid tier)
 - **Environment variables:** add each one privately in the Render dashboard; do not set `PORT`

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: velora-ai
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_MODEL
+        value: openrouter/auto
+      - key: OWNER_DASHBOARD_TOKEN
+        sync: false
+      - key: OWNER_TOTP_SECRET
+        sync: false

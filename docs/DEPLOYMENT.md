@@ -18,7 +18,7 @@ committed. Only code and docs go to GitHub.
    | Field | Value |
    | --- | --- |
    | Root Directory | *(blank)* |
-   | Build Command | `npm install` |
+   | Build Command | `npm install && npm run build` |
    | Start Command | `npm start` |
    | Instance Type | Free (or any paid tier) |
 
